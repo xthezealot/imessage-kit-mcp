@@ -1,0 +1,35 @@
+{
+  "name": "imessage-kit-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for iMessage — read, send, and automate conversations via iMessage Kit",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "inspector": "bunx @modelcontextprotocol/inspector src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xthezealot/imessage-kit-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "imessage",
+    "imessage-kit",
+    "messaging",
+    "automation",
+    "bun"
+  ],
+  "author": {
+    "name": "The Zealot",
+    "url": "https://github.com/xthezealot"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xthezealot/imessage-kit-mcp/issues"
+  },
+  "homepage": "https://github.com/xthezealot/imessage-kit-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.16.0",
+    "@photon-ai/imessage-kit": "^1.1.3"
+  }
+}
